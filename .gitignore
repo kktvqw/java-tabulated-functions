@@ -1,11 +1,30 @@
-# Python-generated files
-__pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
+# Java compiled files
+*.class
 
-# Virtual environments
-.venv
-задания
+# Build directories
+out/
+build/
+target/
+bin/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Gradle
+.gradle/
+
+# Python environment
+.venv/
+__pycache__/
+.python-version
+
+# University materials
+/задания/
+
+# Operating system files
+.DS_Store
+Thumbs.db
